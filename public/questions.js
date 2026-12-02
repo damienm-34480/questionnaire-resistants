@@ -13,27 +13,27 @@ const SOUS_TITRE = "Teste tes connaissances sur la Résistance.";
 
 const QUESTIONS = [
   {
-    question: "ici question",
+    question: "quel est la nationalité de Ivan tchernov ?",
     reponses: ["ici réponse", "ici réponse", "ici réponse", "ici réponse"],
-    bonne: 0
+    bonne: 3
   },
   {
-    question: "ici question",
+    question: "comment s'appelle le premier résistant qu'il rencontre ?",
     reponses: ["ici réponse", "ici réponse", "ici réponse", "ici réponse"],
-    bonne: 0
+    bonne: 2
   },
   {
-    question: "ici question",
+    question: "où se rejoignent les resistants pour élaboré leur plan ?",
     reponses: ["ici réponse", "ici réponse", "ici réponse", "ici réponse"],
-    bonne: 0
+    bonne: 2
   },
   {
-    question: "ici question",
+    question: "comment est mort Ivan ?",
     reponses: ["ici réponse", "ici réponse", "ici réponse", "ici réponse"],
-    bonne: 0
+    bonne: 1
   },
   {
-    question: "ici question",
+    question: "dans quelle village est-il mort ?",
     reponses: ["ici réponse", "ici réponse", "ici réponse", "ici réponse"],
     bonne: 0
   }
