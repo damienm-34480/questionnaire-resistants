@@ -14,27 +14,27 @@ const SOUS_TITRE = "Teste tes connaissances sur la Résistance.";
 const QUESTIONS = [
   {
     question: "quel est la nationalité de Ivan tchernov ?",
-    reponses: ["ici réponse", "ici réponse", "ici réponse", "ici réponse"],
+    reponses: ["allemand", "américain", "français", "soviétique"],
     bonne: 3
   },
   {
     question: "comment s'appelle le premier résistant qu'il rencontre ?",
-    reponses: ["ici réponse", "ici réponse", "ici réponse", "ici réponse"],
+    reponses: ["Sergeï", "Boris", "Lucien", "Dimitri"],
     bonne: 2
   },
   {
     question: "où se rejoignent les resistants pour élaboré leur plan ?",
-    reponses: ["ici réponse", "ici réponse", "ici réponse", "ici réponse"],
+    reponses: ["chez Lucien", "peu importe l'endroit", "dans une cabane en bois", "dans une encienne mine"],
     bonne: 2
   },
   {
     question: "comment est mort Ivan ?",
-    reponses: ["ici réponse", "ici réponse", "ici réponse", "ici réponse"],
+    reponses: ["torturé par les allemands", "ils s'est pris une balle par des soldats allemand", "ils s'est suicider", "en sauvant un coéquipier"],
     bonne: 1
   },
   {
     question: "dans quelle village est-il mort ?",
-    reponses: ["ici réponse", "ici réponse", "ici réponse", "ici réponse"],
+    reponses: ["a Villemotier", "on ne le sait pas", "a Thorez", "a Arsi"],
     bonne: 0
   }
 ];
