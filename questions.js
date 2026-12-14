@@ -29,7 +29,7 @@ const QUESTIONS = [
   },
   {
     question: "où se rejoignent les resistants pour élaboré leur plan ?",
-    reponses: ["chez Lucien", "peu importe l'endroit", "dans une cabane en bois", "dans une encienne mine"],
+    reponses: ["chez Lucien", "peu importe l'endroit", "dans une cabane en bois", "dans une ancienne mine"],
     bonne: 2,
     explication: "(mettre explication ici)"
   },
