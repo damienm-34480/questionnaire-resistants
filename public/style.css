@@ -45,14 +45,11 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 .choix .anim-faux{animation:secousse .45s ease-in-out, halo-rouge .8s ease-out}
 @keyframes entree{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @keyframes tampon{0%{opacity:0;transform:scale(1.8) rotate(-6deg)}100%{opacity:1;transform:none}}
-@keyframes bond{0%{transform:scale(1)}35%{transform:scale(1.04)}65%{transform:scale(.99)}100%{transform:scale(1)}}
-@keyframes secousse{0%,100%{transform:translateX(0)}15%{transform:translateX(-9px)}35%{transform:translateX(8px)}55%{transform:translateX(-6px)}75%{transform:translateX(4px)}}
-@keyframes halo-vert{from{box-shadow:0 0 0 0 color-mix(in srgb,var(--vert) 55%,transparent)}to{box-shadow:0 0 0 14px transparent}}
-@keyframes halo-rouge{from{box-shadow:0 0 0 0 color-mix(in srgb,var(--rouge) 55%,transparent)}to{box-shadow:0 0 0 14px transparent}}
-@media (prefers-reduced-motion:reduce){
-  .barre div{transition:none}
-  .retour,.retour .verdict,.choix .anim-juste,.choix .anim-faux{animation:none}
-}
+@keyframes bond{0%{transform:scale(1)}35%{transform:scale(1.06)}65%{transform:scale(.98)}100%{transform:scale(1)}}
+@keyframes secousse{0%,100%{transform:translateX(0)}15%{transform:translateX(-12px)}35%{transform:translateX(10px)}55%{transform:translateX(-8px)}75%{transform:translateX(5px)}}
+@keyframes halo-vert{from{box-shadow:0 0 0 0 color-mix(in srgb,var(--vert) 55%,transparent)}to{box-shadow:0 0 0 20px transparent}}
+@keyframes halo-rouge{from{box-shadow:0 0 0 0 color-mix(in srgb,var(--rouge) 55%,transparent)}to{box-shadow:0 0 0 20px transparent}}
+@media (prefers-reduced-motion:reduce){.barre div{transition:none}}
 
 /* dashboard */
 .entete{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:20px}
@@ -83,3 +80,9 @@ body{
   background: color-mix(in srgb, var(--papier) 82%, transparent);
   backdrop-filter: blur(4px);
 }
+
+/* la carte entière clignote selon la réponse */
+.tract:has(.anim-juste){animation:carte-juste .9s ease-out}
+.tract:has(.anim-faux){animation:carte-faux .9s ease-out}
+@keyframes carte-juste{0%{border-color:var(--vert);box-shadow:6px 6px 0 var(--vert)}100%{border-color:var(--trait);box-shadow:6px 6px 0 var(--trait)}}
+@keyframes carte-faux{0%{border-color:var(--rouge);box-shadow:6px 6px 0 var(--rouge)}100%{border-color:var(--trait);box-shadow:6px 6px 0 var(--trait)}}
