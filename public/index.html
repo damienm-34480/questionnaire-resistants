@@ -110,7 +110,7 @@ function repondre(i, zone){
       <p class="explication"></p>
     </div>
     <button class="btn" id="next">${dernier ? "Envoyer mes réponses" : "Question suivante"}</button>`;
-  suite.querySelector(".verdict").textContent = juste ? "✔ Bonne réponse" : "✘ Raté";
+  suite.querySelector(".verdict").textContent = juste ? "✔ Bonne réponse" : "✘ Réponse fausse";
   suite.querySelector(".explication").textContent = q.explication || "";
   if (!q.explication) suite.querySelector(".explication").remove();
 
